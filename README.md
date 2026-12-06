@@ -1,5 +1,5 @@
 
-# ¡Hola! Soy Sergio Montiel 👋
+# ¡Hola! Soy Sergio Montiel 
 
 ### Estudiante de Ingeniería de Sistemas | Desarrollador de Software
 
@@ -9,16 +9,16 @@ Me caracterizo por mi responsabilidad, capacidad de aprendizaje, pensamiento ló
 
 ---
 
-## 👨‍💻 Sobre mí
+##  Sobre mí
 
-- 🎓 Estudiante de noveno semestre de Ingeniería de Sistemas.
-- 💻 Interesado en el desarrollo de software y la innovación tecnológica.
-- 🚀 Experiencia en el desarrollo de proyectos académicos y personales.
-- 🔐 Interés en ciberseguridad y nuevas tecnologías.
-- 🌱 En constante aprendizaje y fortalecimiento de mis habilidades técnicas.
-- 🤝 En búsqueda de oportunidades de prácticas profesionales.
+-  Estudiante de noveno semestre de Ingeniería de Sistemas.
+-  Interesado en el desarrollo de software y la innovación tecnológica.
+-  Experiencia en el desarrollo de proyectos académicos y personales.
+-  Interés en ciberseguridad y nuevas tecnologías.
+-  En constante aprendizaje y fortalecimiento de mis habilidades técnicas.
+-  En búsqueda de oportunidades de prácticas profesionales.
 
-## 🛠️ Tecnologías y herramientas
+##  Tecnologías y herramientas
 
 **Lenguajes de programación**
 - Java
@@ -39,7 +39,7 @@ Me caracterizo por mi responsabilidad, capacidad de aprendizaje, pensamiento ló
 - Android Studio
 - Linux
 
-## 🚀 Áreas de interés
+##  Áreas de interés
 
 - Ingeniería de software
 - Desarrollo de aplicaciones web
@@ -48,16 +48,16 @@ Me caracterizo por mi responsabilidad, capacidad de aprendizaje, pensamiento ló
 - Ciberseguridad
 - Gestión de bases de datos
 
-## 📂 Proyectos destacados
+##  Proyectos destacados
 
 Actualmente estoy organizando y documentando mis proyectos académicos y personales. Te invito a explorar mis repositorios para conocer mi experiencia y trabajo.
 
-## 🌎 Idiomas
+##  Idiomas
 
 - Español: Nativo
 - Inglés: Intermedio
 
-## 📫 Contacto
+##  Contacto
 
 - **Correo:** [sergiomontiel0305@gmail.com](mailto:sergiomontiel0305@gmail.com)
 - **GitHub:** [github.com/sergiom0305](https://github.com/sergiom0305)
@@ -74,4 +74,4 @@ I'm currently looking for an internship opportunity where I can apply my knowled
 
 ---
 
-⭐ ¡Gracias por visitar mi perfil!
+ ¡Gracias por visitar mi perfil!
