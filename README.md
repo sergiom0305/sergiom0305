@@ -24,6 +24,9 @@ Me caracterizo por mi responsabilidad, capacidad de aprendizaje, pensamiento ló
 - Java
 - JavaScript
 - Python
+- HTML
+- CSS
+- Json
 
 **Frameworks y desarrollo**
 - React
