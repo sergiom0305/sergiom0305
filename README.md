@@ -38,6 +38,8 @@ Me caracterizo por mi responsabilidad, capacidad de aprendizaje, pensamiento ló
 - Git y GitHub
 - Android Studio
 - Linux
+- Visual Studio Code
+- Cisco Packet Tracer
 
 ##  Áreas de interés
 
